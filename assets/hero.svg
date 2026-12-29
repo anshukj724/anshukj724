@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" role="img" aria-labelledby="title desc">
+<title id="title">Anshu Jha — Data, Machine Learning and Finance</title>
+<desc id="desc">A dark animated grid with an orbiting data visualization.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#090b10"/><stop offset="1" stop-color="#142b30"/></linearGradient>
+  <linearGradient id="accent"><stop stop-color="#5eead4"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+  <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#91c9c4" stroke-opacity=".10"/></pattern>
+  <radialGradient id="glow"><stop stop-color="#36cbb9" stop-opacity=".24"/><stop offset="1" stop-color="#36cbb9" stop-opacity="0"/></radialGradient>
+  <clipPath id="clip"><rect x="1" y="1" width="998" height="298" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1000" height="300" fill="url(#bg)"/><rect width="1000" height="300" fill="url(#grid)"/>
+<circle cx="820" cy="150" r="155" fill="url(#glow)"/>
+<g fill="none" stroke="#5eead4" stroke-opacity=".25">
+<circle cx="820" cy="150" r="104"/><circle cx="820" cy="150" r="77"/><circle cx="820" cy="150" r="48"/>
+<ellipse cx="820" cy="150" rx="125" ry="43" transform="rotate(-28 820 150)"/>
+</g>
+<g><animateTransform attributeName="transform" type="rotate" from="0 820 150" to="360 820 150" dur="16s" repeatCount="indefinite"/>
+<circle cx="820" cy="46" r="5" fill="#5eead4"/><circle cx="897" cy="150" r="4" fill="#a78bfa"/>
+</g>
+<g><animateTransform attributeName="transform" type="rotate" from="360 820 150" to="0 820 150" dur="11s" repeatCount="indefinite"/>
+<circle cx="820" cy="102" r="4" fill="#c4b5fd"/><circle cx="743" cy="150" r="3" fill="#5eead4"/>
+</g>
+<path d="M791 158l17-19 15 12 23-27" fill="none" stroke="url(#accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="48" y="66" fill="#5eead4" font-family="Consolas,monospace" font-size="14" letter-spacing="3">PORTFOLIO / ANSHUKJ724</text>
+<text x="44" y="143" fill="#f5f7fa" font-size="64" font-weight="700" letter-spacing="-2">Anshu Jha</text>
+<text x="48" y="185" fill="#c4d5d7" font-size="23">Machine Learning · Data Analytics · Finance</text>
+<rect x="48" y="215" width="510" height="3" rx="1.5" fill="url(#accent)"><animate attributeName="opacity" values=".5;1;.5" dur="4s" repeatCount="indefinite"/></rect>
+<text x="48" y="251" fill="#9bb1b5" font-family="Consolas,monospace" font-size="15">Python  /  Financial Modelling  /  ML</text>
+</g>
+</g><rect x="1" y="1" width="998" height="298" rx="18" fill="none" stroke="#315057" stroke-width="2"/>
+</svg>
