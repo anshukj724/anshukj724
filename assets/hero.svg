@@ -1,33 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" role="img" aria-labelledby="title desc">
-<title id="title">Anshu Jha — Data, Machine Learning and Finance</title>
-<desc id="desc">A dark animated grid with an orbiting data visualization.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" role="img" aria-labelledby="title desc">
+<title id="title">Anshu Jha | Data, Machine Learning and Finance</title>
+<desc id="desc">An animated market-style chart beside Anshu's portfolio introduction. The chart is illustrative.</desc>
 <defs>
-  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#090b10"/><stop offset="1" stop-color="#142b30"/></linearGradient>
-  <linearGradient id="accent"><stop stop-color="#5eead4"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
-  <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#91c9c4" stroke-opacity=".10"/></pattern>
-  <radialGradient id="glow"><stop stop-color="#36cbb9" stop-opacity=".24"/><stop offset="1" stop-color="#36cbb9" stop-opacity="0"/></radialGradient>
-  <clipPath id="clip"><rect x="1" y="1" width="998" height="298" rx="18"/></clipPath>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10151f"/><stop offset="1" stop-color="#202033"/></linearGradient>
+ <linearGradient id="trace"><stop stop-color="#ffb454"/><stop offset=".55" stop-color="#ffdb91"/><stop offset="1" stop-color="#6de1d1"/></linearGradient>
+ <linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffb454" stop-opacity=".32"/><stop offset="1" stop-color="#ffb454" stop-opacity="0"/></linearGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#a8b4c9" stroke-opacity=".12"/></pattern>
+ <clipPath id="frame"><rect width="1000" height="320" rx="18"/></clipPath>
+ <clipPath id="reveal"><rect x="560" y="55" width="410" height="220"><animate attributeName="width" values="0;410;410" keyTimes="0;.7;1" dur="6s" repeatCount="indefinite"/></rect></clipPath>
 </defs>
-<g clip-path="url(#clip)">
-<rect width="1000" height="300" fill="url(#bg)"/><rect width="1000" height="300" fill="url(#grid)"/>
-<circle cx="820" cy="150" r="155" fill="url(#glow)"/>
-<g fill="none" stroke="#5eead4" stroke-opacity=".25">
-<circle cx="820" cy="150" r="104"/><circle cx="820" cy="150" r="77"/><circle cx="820" cy="150" r="48"/>
-<ellipse cx="820" cy="150" rx="125" ry="43" transform="rotate(-28 820 150)"/>
+<g clip-path="url(#frame)">
+ <rect width="1000" height="320" fill="url(#bg)"/>
+ <rect x="535" y="0" width="465" height="320" fill="url(#grid)"/>
+ <path d="M535 0V320" stroke="#667389" stroke-opacity=".35"/>
+ <g font-family="Segoe UI,Arial,sans-serif">
+  <text x="40" y="48" fill="#ffb454" font-family="Consolas,monospace" font-size="13" letter-spacing="3">ANSHUKJ724 / PORTFOLIO</text>
+  <text x="37" y="126" fill="#fff6e7" font-size="68" font-weight="700" letter-spacing="-3">Anshu Jha</text>
+  <text x="41" y="170" fill="#e2e6ef" font-size="24" font-weight="600">Machine Learning &amp; Finance</text>
+  <text x="41" y="202" fill="#acb9cd" font-size="19">Data analytics · Financial modelling</text>
+  <rect x="41" y="233" width="420" height="2" fill="#455067"/>
+  <rect x="41" y="233" width="105" height="2" fill="#ffb454"><animate attributeName="x" values="41;356;41" dur="5s" repeatCount="indefinite"/></rect>
+  <text x="41" y="272" fill="#c5cbd7" font-family="Consolas,monospace" font-size="14">B.Com FinTech Student</text>
+ </g>
+ <g font-family="Consolas,monospace" font-size="12" fill="#aab8cb"><text x="560" y="34" letter-spacing="2">DATA VISUALISATION</text><text x="560" y="296">ILLUSTRATIVE SERIES</text></g>
+ <g fill="#6de1d1" opacity=".42">
+ <rect x="563" y="253" width="9" height="15" rx="2"><animate attributeName="opacity" values=".35;.85;.35" dur="2s" begin="0s" repeatCount="indefinite"/></rect><rect x="586" y="244" width="9" height="24" rx="2"><animate attributeName="opacity" values=".35;.85;.35" dur="3s" begin="0.12s" repeatCount="indefinite"/></rect><rect x="609" y="248" width="9" height="20" rx="2"><animate attributeName="opacity" values=".35;.85;.35" dur="4s" begin="0.24s" repeatCount="indefinite"/></rect><rect x="632" y="233" width="9" height="35" rx="2"><animate attributeName="opacity" values=".35;.85;.35" dur="2s" begin="0.36s" repeatCount="indefinite"/></rect><rect x="655" y="239" width="9" height="29" rx="2"><animate attributeName="opacity" values=".35;.85;.35" dur="3s" begin="0.48s" repeatCount="indefinite"/></rect><rect x="678" y="224" width="9" height="44" rx="2"><animate attributeName="opacity" values=".35;.85;.35" dur="4s" begin="0.6s" repeatCount="indefinite"/></rect><rect x="701" y="232" width="9" height="36" rx="2"><animate attributeName="opacity" values=".35;.85;.35" dur="2s" begin="0.72s" repeatCount="indefinite"/></rect><rect x="724" y="214" width="9" height="54" rx="2"><animate attributeName="opacity" values=".35;.85;.35" dur="3s" begin="0.84s" repeatCount="indefinite"/></rect><rect x="747" y="226" width="9" height="42" rx="2"><animate attributeName="opacity" values=".35;.85;.35" dur="4s" begin="0.96s" repeatCount="indefinite"/></rect><rect x="770" y="211" width="9" height="57" rx="2"><animate attributeName="opacity" values=".35;.85;.35" dur="2s" begin="1.08s" repeatCount="indefinite"/></rect><rect x="793" y="220" width="9" height="48" rx="2"><animate attributeName="opacity" values=".35;.85;.35" dur="3s" begin="1.2s" repeatCount="indefinite"/></rect><rect x="816" y="206" width="9" height="62" rx="2"><animate attributeName="opacity" values=".35;.85;.35" dur="4s" begin="1.3199999999999998s" repeatCount="indefinite"/></rect><rect x="839" y="215" width="9" height="53" rx="2"><animate attributeName="opacity" values=".35;.85;.35" dur="2s" begin="1.44s" repeatCount="indefinite"/></rect><rect x="862" y="197" width="9" height="71" rx="2"><animate attributeName="opacity" values=".35;.85;.35" dur="3s" begin="1.56s" repeatCount="indefinite"/></rect><rect x="885" y="209" width="9" height="59" rx="2"><animate attributeName="opacity" values=".35;.85;.35" dur="4s" begin="1.68s" repeatCount="indefinite"/></rect><rect x="908" y="192" width="9" height="76" rx="2"><animate attributeName="opacity" values=".35;.85;.35" dur="2s" begin="1.7999999999999998s" repeatCount="indefinite"/></rect><rect x="931" y="185" width="9" height="83" rx="2"><animate attributeName="opacity" values=".35;.85;.35" dur="3s" begin="1.92s" repeatCount="indefinite"/></rect>
+ </g>
+ <g clip-path="url(#reveal)">
+ <path d="M560 230 L583 212 606 220 629 184 652 195 675 160 698 177 721 146 744 160 767 123 790 138 813 111 836 122 859 92 882 104 905 75 928 84 951 58 L951 270H560Z" fill="url(#area)"/>
+ <path d="M560 230 L583 212 606 220 629 184 652 195 675 160 698 177 721 146 744 160 767 123 790 138 813 111 836 122 859 92 882 104 905 75 928 84 951 58" fill="none" stroke="url(#trace)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+ <circle cx="951" cy="58" r="5" fill="#6de1d1"><animate attributeName="r" values="4;8;4" dur="1.6s" repeatCount="indefinite"/></circle>
+ </g>
 </g>
-<g><animateTransform attributeName="transform" type="rotate" from="0 820 150" to="360 820 150" dur="16s" repeatCount="indefinite"/>
-<circle cx="820" cy="46" r="5" fill="#5eead4"/><circle cx="897" cy="150" r="4" fill="#a78bfa"/>
-</g>
-<g><animateTransform attributeName="transform" type="rotate" from="360 820 150" to="0 820 150" dur="11s" repeatCount="indefinite"/>
-<circle cx="820" cy="102" r="4" fill="#c4b5fd"/><circle cx="743" cy="150" r="3" fill="#5eead4"/>
-</g>
-<path d="M791 158l17-19 15 12 23-27" fill="none" stroke="url(#accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<g font-family="Segoe UI,Arial,sans-serif">
-<text x="48" y="66" fill="#5eead4" font-family="Consolas,monospace" font-size="14" letter-spacing="3">PORTFOLIO / ANSHUKJ724</text>
-<text x="44" y="143" fill="#f5f7fa" font-size="64" font-weight="700" letter-spacing="-2">Anshu Jha</text>
-<text x="48" y="185" fill="#c4d5d7" font-size="23">Machine Learning · Data Analytics · Finance</text>
-<rect x="48" y="215" width="510" height="3" rx="1.5" fill="url(#accent)"><animate attributeName="opacity" values=".5;1;.5" dur="4s" repeatCount="indefinite"/></rect>
-<text x="48" y="251" fill="#9bb1b5" font-family="Consolas,monospace" font-size="15">Python  /  Financial Modelling  /  ML</text>
-</g>
-</g><rect x="1" y="1" width="998" height="298" rx="18" fill="none" stroke="#315057" stroke-width="2"/>
 </svg>
